@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Produtos — Loja Diversa</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Loja Diversa</h1>
+      <nav class="nav">
+        <a href="../index.html">Início</a>
+        <a href="../users/users.html">Usuários</a>
+        <a href="products.html">Produtos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h2>Produtos</h2>
+
+    <form id="productForm" class="form" novalidate>
+      <div class="row">
+        <input id="title" class="input" placeholder="Título" />
+        <input id="brand" class="input" placeholder="Marca" />
+      </div>
+      <div class="row" style="margin-top:8px">
+        <input id="category" class="input" placeholder="Categoria" />
+        <input id="price" class="input" placeholder="Preço (R$)" type="number" step="0.01"/>
+      </div>
+      <div style="margin-top:8px">
+        <input id="thumbnail" class="input" placeholder="URL da foto (opcional)" />
+      </div>
+      <div style="margin-top:8px">
+        <textarea id="description" class="input" placeholder="Descrição" rows="3"></textarea>
+      </div>
+
+      <div style="margin-top:10px">
+        <button class="btn" type="submit">Adicionar produto</button>
+        <button id="resetProducts" type="button" class="btn secondary">Recarregar lista API</button>
+      </div>
+      <p id="productFormError" class="small" style="color:#b91c1c; margin-top:8px"></p>
+    </form>
+
+    <section>
+      <h3>Lista de produtos</h3>
+      <div id="productsList" class="list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Use a API pública: https://dummyjson.com/products</small>
+    </div>
+  </footer>
+
+  <script src="./products.js"></script>
+</body>
+</html>
